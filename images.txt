@@ -20,4 +20,5 @@
 #--platform=linux/arm64 infiniflow/sandbox-executor-manager:latest
 #--platform=linux/arm64 infiniflow/sandbox-base-python:latest
 #--platform=linux/arm64 infiniflow/sandbox-base-nodejs:latest
---platform=linux/arm64 infiniflow/ragflow:v0.26.2
+#--platform=linux/arm64 infiniflow/ragflow:v0.26.2
+zenosai/monkeyocr:260304
