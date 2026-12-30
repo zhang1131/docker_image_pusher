@@ -24,4 +24,4 @@
 #zenosai/monkeyocr:260304
 #searxng/searxng:latest
 #ghcr.io/ibm/mcp-context-forge:latest
---platform linux/amd64 open-edge-platform/geti-cuda:3.4.0
+--platform=linux/amd64 ghcr.io/open-edge-platform/geti-cuda:3.4.0
